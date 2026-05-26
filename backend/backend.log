@@ -1,0 +1,670 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\HP\\Desktop\\TRM Web WW\\backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [2472] using WatchFiles
+INFO:     Started server process [17188]
+INFO:     Waiting for application startup.
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-05-26 15:22:30,777 - trms - INFO - WiseRecruitment API started
+INFO:     Application startup complete.
+INFO:     127.0.0.1:61518 - "GET /candidates HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61518 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61540 - "OPTIONS /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "OPTIONS /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61541 - "OPTIONS /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61541 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61567 - "OPTIONS /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61566 - "OPTIONS /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61568 - "OPTIONS /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61569 - "OPTIONS /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61569 - "GET /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61568 - "GET /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61566 - "GET /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61569 - "GET /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61710 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61711 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61711 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61711 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61729 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:61861 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61861 - "GET /api/v1/dashboard HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61861 - "GET /api/v1/dashboard HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61862 - "POST /api/v1/candidates/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61863 - "POST /api/v1/candidates/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62076 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62082 - "POST /api/v1/candidates/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62095 - "GET /api/v1/dashboard HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62095 - "GET /api/v1/dashboard HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62096 - "POST /api/v1/candidates/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62102 - "POST /api/v1/candidates/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62103 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62103 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62103 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "POST /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "OPTIONS /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62129 - "POST /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62129 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "OPTIONS /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62103 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62322 - "OPTIONS /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62323 - "OPTIONS /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62321 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62321 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62323 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62330 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62330 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62330 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62340 - "OPTIONS /api/v1/candidates/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62340 - "POST /api/v1/candidates/upload HTTP/1.1" 201 Created
+C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\pypdf\_crypt_providers\_cryptography.py:32: CryptographyDeprecationWarning: ARC4 has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.ARC4 and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  from cryptography.hazmat.primitives.ciphers.algorithms import AES, ARC4
+INFO:     127.0.0.1:62340 - "OPTIONS /api/v1/candidates/by-resume/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "GET /api/v1/candidates/by-resume/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "OPTIONS /api/v1/candidates/13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62347 - "OPTIONS /api/v1/candidates/13/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "OPTIONS /api/v1/candidates/13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62347 - "OPTIONS /api/v1/candidates/13/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62347 - "GET /api/v1/candidates/13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "GET /api/v1/candidates/13/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62347 - "GET /api/v1/candidates/13 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62346 - "GET /api/v1/candidates/13/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62352 - "OPTIONS /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62352 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62353 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "OPTIONS /api/v1/candidates/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "OPTIONS /api/v1/candidates/7/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "OPTIONS /api/v1/candidates/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "OPTIONS /api/v1/candidates/7/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "GET /api/v1/candidates/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "GET /api/v1/candidates/7/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "GET /api/v1/candidates/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62354 - "GET /api/v1/candidates/7/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62500 - "POST /api/v1/candidates/upload HTTP/1.1" 201 Created
+Resume parse failed for 8: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Background parse failed for resume 8: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\routes\candidates.py", line 189, in _run_parse_pipeline
+    process_resume(db, resume_id, file_content=file_content)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 89, in process_resume
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 103, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 929, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+INFO:     127.0.0.1:62500 - "OPTIONS /api/v1/candidates/by-resume/8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62500 - "GET /api/v1/candidates/by-resume/8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62502 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62502 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62502 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "OPTIONS /api/v1/candidates?page=1&page_size=20&status=new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/v1/candidates?page=1&page_size=20&status=new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "OPTIONS /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "OPTIONS /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62540 - "OPTIONS /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "OPTIONS /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "GET /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "GET /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62540 - "GET /api/v1/candidates/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62539 - "GET /api/v1/candidates/6/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62559 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62559 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62561 - "OPTIONS /api/v1/candidates/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62562 - "OPTIONS /api/v1/candidates/10/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62561 - "OPTIONS /api/v1/candidates/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62562 - "OPTIONS /api/v1/candidates/10/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62562 - "GET /api/v1/candidates/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62561 - "GET /api/v1/candidates/10/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62562 - "GET /api/v1/candidates/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62561 - "GET /api/v1/candidates/10/interactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62572 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62572 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62573 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62573 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62626 - "OPTIONS /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62626 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62627 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62626 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62626 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62627 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62629 - "POST /api/v1/candidates/upload HTTP/1.1" 201 Created
+Resume parse failed for 9: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Background parse failed for resume 9: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\routes\candidates.py", line 189, in _run_parse_pipeline
+    process_resume(db, resume_id, file_content=file_content)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 89, in process_resume
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 103, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 929, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+INFO:     127.0.0.1:62629 - "OPTIONS /api/v1/candidates/by-resume/9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62629 - "GET /api/v1/candidates/by-resume/9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62630 - "GET /api/v1/candidates?page=1&page_size=20&status=new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62657 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62657 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "POST /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "OPTIONS /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "OPTIONS /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "OPTIONS /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62657 - "OPTIONS /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62658 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "OPTIONS /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "POST /api/v1/auth/login/json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "GET /api/v1/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62709 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62709 - "GET /api/v1/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62709 - "OPTIONS /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "OPTIONS /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62707 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62709 - "GET /api/v1/candidates?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "OPTIONS /api/v1/candidates/upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "POST /api/v1/candidates/upload HTTP/1.1" 201 Created
+Resume parse failed for 10: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Background parse failed for resume 10: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.IntegrityError: UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 54, in process_resume
+    candidate, dup = CandidateService.create(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\candidate_service.py", line 89, in create
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1256, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1231, in _prepare_impl
+    self.session.flush()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4312, in flush
+    self._flush(objects)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4447, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4408, in _flush
+    flush_context.execute()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1137, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1843, in _execute_context
+    return self._exec_insertmany_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2121, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2113, in _exec_insertmany_context
+    dialect.do_execute(
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 922, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\routes\candidates.py", line 189, in _run_parse_pipeline
+    process_resume(db, resume_id, file_content=file_content)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\app\services\resume_parse_pipeline.py", line 89, in process_resume
+    db.commit()
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1969, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 103, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+  File "C:\Users\HP\Desktop\TRM Web WW\backend\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 929, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: candidate_skills.candidate_id, candidate_skills.skill_id
+[SQL: INSERT INTO candidate_skills (candidate_id, skill_id, proficiency) VALUES (?, ?, ?) RETURNING id]
+[parameters: (14, 5, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj) (Background on this error at: https://sqlalche.me/e/20/7s2a)
+INFO:     127.0.0.1:62710 - "OPTIONS /api/v1/candidates/by-resume/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "GET /api/v1/candidates/by-resume/10 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app\services\resume_parsing_service.py'. Reloading...
+INFO:     127.0.0.1:55816 - "OPTIONS /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55816 - "GET /api/v1/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49463 - "GET /api/v1/notifications HTTP/1.1" 200 OK

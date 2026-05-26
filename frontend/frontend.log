@@ -1,0 +1,153 @@
+
+> trms-frontend@1.0.0 dev
+> next dev
+
+   ▲ Next.js 14.1.0
+   - Local:        http://localhost:3000
+   - Environments: .env.local
+
+ ✓ Ready in 5s
+ ○ Compiling /candidates ...
+ ✓ Compiled /upload in 17.2s (817 modules)
+ ○ Compiling /candidates/[id] ...
+ ✓ Compiled /candidates/[id] in 1685ms (829 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.1s (853 modules)
+ ✓ Compiled in 2.1s (821 modules)
+ ✓ Compiled in 2.6s (821 modules)
+ ✓ Compiled in 1578ms (821 modules)
+ ✓ Compiled in 1383ms (821 modules)
+ ✓ Compiled in 979ms (821 modules)
+ ○ Compiling / ...
+<w> [webpack.cache.PackFileCacheStrategy] Restoring pack failed from C:\Users\HP\Desktop\TRM Web WW\frontend\.next\cache\webpack\client-development.pack.gz: Error: incorrect header check
+ ✓ Compiled / in 1397ms (822 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 6.6s (1870 modules)
+ ○ Compiling /upload ...
+ ✓ Compiled /upload in 772ms (997 modules)
+ ✓ Compiled in 2.2s (1882 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\HP\Desktop\TRM Web WW\frontend\.next\cache\webpack\client-development\1.pack.gz_' -> 'C:\Users\HP\Desktop\TRM Web WW\frontend\.next\cache\webpack\client-development\1.pack.gz'
+ ✓ Compiled in 1671ms (1882 modules)
+ ○ Compiling /not-found ...
+ ✓ Compiled /not-found in 961ms (1873 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 2.1s (1889 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 2.2s (1889 modules)
+ ⨯ src\app\(dashboard)\layout.tsx (12:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at DashboardLayout (layout.tsx:23:20)
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardLayout[39m({ children }[33m:[39m { children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m }) {[0m
+[0m [90m 11 |[39m   [36mconst[39m { isAuthenticated[33m,[39m setAuth } [33m=[39m useAuthStore()[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([33m![39misAuthenticated)[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   useEffect(() [33m=>[39m {[0m
+ ○ Compiling / ...
+ ✓ Compiled / in 837ms (1000 modules)
+ ⨯ src\app\(dashboard)\layout.tsx (12:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at DashboardLayout (layout.tsx:23:20)
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardLayout[39m({ children }[33m:[39m { children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m }) {[0m
+[0m [90m 11 |[39m   [36mconst[39m { isAuthenticated[33m,[39m setAuth } [33m=[39m useAuthStore()[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([33m![39misAuthenticated)[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   useEffect(() [33m=>[39m {[0m
+ ⨯ src\app\(dashboard)\layout.tsx (12:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at DashboardLayout (layout.tsx:23:20)
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardLayout[39m({ children }[33m:[39m { children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m }) {[0m
+[0m [90m 11 |[39m   [36mconst[39m { isAuthenticated[33m,[39m setAuth } [33m=[39m useAuthStore()[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([33m![39misAuthenticated)[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   useEffect(() [33m=>[39m {[0m
+ ⨯ src\app\(dashboard)\layout.tsx (12:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at DashboardLayout (layout.tsx:23:20)
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardLayout[39m({ children }[33m:[39m { children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m }) {[0m
+[0m [90m 11 |[39m   [36mconst[39m { isAuthenticated[33m,[39m setAuth } [33m=[39m useAuthStore()[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([33m![39misAuthenticated)[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   useEffect(() [33m=>[39m {[0m
+ ✓ Compiled in 832ms (901 modules)
+ ⨯ src\app\(dashboard)\layout.tsx (12:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at DashboardLayout (layout.tsx:23:20)
+[0m [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboardLayout[39m({ children }[33m:[39m { children[33m:[39m [33mReact[39m[33m.[39m[33mReactNode[39m }) {[0m
+[0m [90m 11 |[39m   [36mconst[39m { isAuthenticated[33m,[39m setAuth } [33m=[39m useAuthStore()[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([33m![39misAuthenticated)[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   useEffect(() [33m=>[39m {[0m
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ✓ Compiled in 3.3s (1870 modules)
+ ✓ Compiled in 8.3s (1882 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 740ms (997 modules)
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\HP\Desktop\TRM Web WW\frontend\.next\cache\webpack\client-development\0.pack.gz_' -> 'C:\Users\HP\Desktop\TRM Web WW\frontend\.next\cache\webpack\client-development\0.pack.gz'
+ ○ Compiling /manual-entry ...
+ ✓ Compiled /manual-entry in 3.4s (1900 modules)
+ ○ Compiling / ...
+ ✓ Compiled / in 861ms (1001 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1545ms (1908 modules)
+ ✓ Compiled in 5.1s (2025 modules)
+ ⨯ src\app\(dashboard)\upload\page.tsx (20:17) @ useRouter
+ ⨯ ReferenceError: useRouter is not defined
+    at UploadPage (upload/page.tsx:23:20)
+    at stringify (<anonymous>)
+[0m [90m 18 |[39m[0m
+[0m [90m 19 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mUploadPage[39m() {[0m
+[0m[31m[1m>[22m[39m[90m 20 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m    |[39m                 [31m[1m^[22m[39m[0m
+[0m [90m 21 |[39m   [36mconst[39m [uploading[33m,[39m setUploading] [33m=[39m useState([36mfalse[39m)[33m;[39m[0m
+[0m [90m 22 |[39m   [36mconst[39m [results[33m,[39m setResults] [33m=[39m useState[33m<[39m[33mUploadResult[39m[][33m>[39m([])[33m;[39m[0m
+[0m [90m 23 |[39m   [36mconst[39m activePolling [33m=[39m useRef[33m<[39m[33mSet[39m[33m<[39m[33mnumber[39m[33m>>[39m([36mnew[39m [33mSet[39m())[33m;[39m[0m
+ ✓ Compiled in 2.8s (1893 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./src/app/(dashboard)/upload/page.tsx
+Error: 
+  [31mx[0m Expression expected
+     ,-[[36;1;4mC:\Users\HP\Desktop\TRM Web WW\frontend\src\app\(dashboard)\upload\page.tsx[0m:231:1]
+ [2m231[0m |       )}
+ [2m232[0m |     </div>
+ [2m233[0m |   );
+ [2m234[0m |   );
+     : [31;1m  ^[0m
+ [2m235[0m | }
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/(dashboard)/upload/page.tsx
+ ○ Compiling /_error ...
+ ⨯ ./src/app/(dashboard)/upload/page.tsx
+Error: 
+  [31mx[0m Expression expected
+     ,-[[36;1;4mC:\Users\HP\Desktop\TRM Web WW\frontend\src\app\(dashboard)\upload\page.tsx[0m:231:1]
+ [2m231[0m |       )}
+ [2m232[0m |     </div>
+ [2m233[0m |   );
+ [2m234[0m |   );
+     : [31;1m  ^[0m
+ [2m235[0m | }
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/(dashboard)/upload/page.tsx
+ ✓ Compiled /not-found in 3.4s (2062 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 886ms (2076 modules)
